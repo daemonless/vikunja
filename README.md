@@ -18,13 +18,8 @@ Vikunja is an open-source, self-hostable to-do app. It helps you organize your t
 | **Source** | [https://vikunja.io](https://vikunja.io) |
 | **Website** | [https://vikunja.io](https://vikunja.io) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `pkg` | **FreeBSD Quarterly**. Uses stable, tested packages. | Production stability. |
-| `latest` / `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
-
 ## Prerequisites
+
 Before deploying, ensure your host environment is ready. See the [Quick Start Guide](https://daemonless.io/guides/quick-start) for host setup instructions.
 
 ## Deployment
@@ -579,6 +574,14 @@ OPTION from=ghcr.io/daemonless/vikunja:${tag}
 ```
 
 Save the files above, then run `appjail-director up`.
+
+### Fjord
+
+Install and manage **Vikunja** on FreeBSD with [fjord](https://fjord.daemonless.io):
+
+```bash
+fjord install vikunja
+```
 Open `http://<server>:3456` from another machine (the server's own browser can't use a published port).
 
 ## Parameters
@@ -608,6 +611,12 @@ Open `http://<server>:3456` from another machine (the server's own browser can't
 | Port | Protocol | Description |
 |------|----------|-------------|
 | `3456` | TCP | Web UI |
+
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `pkg` | **FreeBSD Quarterly**. Uses stable, tested packages. | Production stability. |
+| `latest` / `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
 
 **Architectures:** amd64, aarch64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)

@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-01T10:41:09Z",
+  "generated": "2026-12-03T10:18:41Z",
   "image": "vikunja",
   "tags": {
     "pkg-amd64": {
-      "app_version": "2.6.0_3",
+      "app_version": "2.6.0_4",
       "arch": "amd64",
-      "generated": "2026-11-29T21:41:22Z",
+      "generated": "2026-12-03T10:18:02Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -287,14 +287,14 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg-slim",
-            "version": "0.1.1"
+            "version": "0.1.3"
           },
           {
             "licenses": [
               "AGPLv3+"
             ],
             "name": "vikunja",
-            "version": "2.6.0_3"
+            "version": "2.6.0_4"
           }
         ],
         "go": [
