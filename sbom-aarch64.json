@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-07T01:15:53Z",
+  "generated": "2026-12-07T02:20:26Z",
   "image": "vikunja",
   "tags": {
     "pkg-aarch64": {
       "app_version": "2.6.0_4",
       "arch": "aarch64",
-      "generated": "2026-12-07T01:14:04Z",
+      "generated": "2026-12-07T02:18:38Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1083,7 +1083,7 @@
     "pkg-latest-aarch64": {
       "app_version": "2.8.0_2",
       "arch": "aarch64",
-      "generated": "2026-12-07T01:14:08Z",
+      "generated": "2026-12-07T02:18:42Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
