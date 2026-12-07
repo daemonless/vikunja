@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-04T16:19:56Z",
+  "generated": "2026-12-07T01:15:53Z",
   "image": "vikunja",
   "tags": {
     "pkg-aarch64": {
-      "app_version": "2.6.0_3",
+      "app_version": "2.6.0_4",
       "arch": "aarch64",
-      "generated": "2026-12-04T16:17:48Z",
+      "generated": "2026-12-07T01:14:04Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -70,7 +70,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -189,7 +189,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -210,7 +210,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -266,14 +266,14 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
@@ -294,7 +294,7 @@
               "AGPLv3+"
             ],
             "name": "vikunja",
-            "version": "2.6.0_3"
+            "version": "2.6.0_4"
           }
         ],
         "go": [
@@ -1083,7 +1083,7 @@
     "pkg-latest-aarch64": {
       "app_version": "2.8.0_2",
       "arch": "aarch64",
-      "generated": "2026-12-04T16:17:50Z",
+      "generated": "2026-12-07T01:14:08Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1148,7 +1148,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -1267,7 +1267,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -1288,7 +1288,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -1344,14 +1344,14 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
