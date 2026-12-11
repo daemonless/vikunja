@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-03T10:18:41Z",
+  "generated": "2026-12-11T17:48:32Z",
   "image": "vikunja",
   "tags": {
     "pkg-amd64": {
-      "app_version": "2.6.0_4",
+      "app_version": "2.6.0_5",
       "arch": "amd64",
-      "generated": "2026-12-03T10:18:02Z",
+      "generated": "2026-12-11T17:47:51Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -70,7 +70,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -189,7 +189,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -210,7 +210,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -266,14 +266,14 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
@@ -294,7 +294,7 @@
               "AGPLv3+"
             ],
             "name": "vikunja",
-            "version": "2.6.0_4"
+            "version": "2.6.0_5"
           }
         ],
         "go": [
@@ -1046,7 +1046,7 @@
           {
             "name": "stdlib",
             "purl": "",
-            "version": "v1.27.4"
+            "version": "v1.27.5"
           },
           {
             "name": "xorm.io/builder",
