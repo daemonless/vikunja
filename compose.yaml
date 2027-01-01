@@ -3,7 +3,7 @@ name: vikunja
 x-daemonless:
   title: "Vikunja"
   icon: ":material-checkbox-marked-outline:"
-  category: "Productivity"
+  category: "Productivity & Docs"
   description: "Vikunja is an open-source, self-hostable to-do app. It helps you organize your tasks and projects with features like list, kanban, gantt, and table views - all while keeping your data under your control."
   upstream_url: "https://vikunja.io"
   web_url: "https://vikunja.io"
